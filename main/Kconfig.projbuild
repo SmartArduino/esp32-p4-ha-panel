@@ -1,0 +1,48 @@
+menu "Home Panel"
+
+    config PANEL_WIFI_SSID
+        string "Wi-Fi name"
+        default ""
+        help
+            2.4 GHz and 5 GHz networks both work.
+
+    config PANEL_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+
+    config PANEL_HA_URL
+        string "Home Assistant address"
+        default "http://192.168.1.20:8123"
+        help
+            Use the IP address of your Home Assistant, for example
+            http://192.168.1.20:8123. Names ending in .local are not
+            resolved. https:// addresses with a public certificate also work.
+
+    config PANEL_HA_TOKEN
+        string "Home Assistant long-lived access token"
+        default ""
+        help
+            Create one in Home Assistant: your profile, Security,
+            Long-lived access tokens. It is stored in sdkconfig, which is
+            not committed to git.
+
+    config PANEL_HA_ENTITIES
+        string "Entities to show (optional)"
+        default ""
+        help
+            Comma-separated entity ids, for example
+            light.living_room,switch.fan,sensor.bedroom_temperature.
+            Leave empty to let the panel pick lights, switches and common
+            sensors by itself.
+
+    config PANEL_CAMERA
+        bool "Stream the camera"
+        default y
+
+    config PANEL_JPEG_QUALITY
+        int "Camera JPEG quality (1 to 100)"
+        depends on PANEL_CAMERA
+        range 1 100
+        default 60
+
+endmenu
