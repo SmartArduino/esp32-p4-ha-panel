@@ -114,6 +114,7 @@ Wi-Fi 使用标准的 `esp_wifi` 接口。板级定义和无线组件来自 [ESP
 ## 相关项目
 
 - [esp32-p4-airscope](https://github.com/SmartArduino/esp32-p4-airscope):同一块板子上的双频 Wi-Fi 和 BLE 扫描仪。
+- [xiaozhi-esp32-p4-a](https://github.com/SmartArduino/xiaozhi-esp32-p4-a):同一块板子上的小智 AI 语音助手移植。
 - [awesome-esp32-p4](https://github.com/SmartArduino/awesome-esp32-p4):130 多个 ESP32-P4 开源项目。
 
 ## 许可

@@ -114,6 +114,7 @@ Pull requests are welcome.
 ## Related
 
 - [esp32-p4-airscope](https://github.com/SmartArduino/esp32-p4-airscope): dual-band Wi-Fi and BLE scanner for the same board.
+- [xiaozhi-esp32-p4-a](https://github.com/SmartArduino/xiaozhi-esp32-p4-a): the XiaoZhi AI voice assistant ported to the same board.
 - [awesome-esp32-p4](https://github.com/SmartArduino/awesome-esp32-p4): 130+ open-source projects for the ESP32-P4.
 
 ## License
