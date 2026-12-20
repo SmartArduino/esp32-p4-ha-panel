@@ -115,6 +115,7 @@ Wi-Fi 使用标准的 `esp_wifi` 接口。板级定义和无线组件来自 [ESP
 
 - [esp32-p4-airscope](https://github.com/SmartArduino/esp32-p4-airscope):同一块板子上的双频 Wi-Fi 和 BLE 扫描仪。
 - [esp32-p4-mijia-panel](https://github.com/SmartArduino/esp32-p4-mijia-panel):同一块板子上的米家中控屏(非官方),米家 App 扫码登录。
+- [esp32-p4-music-player](https://github.com/SmartArduino/esp32-p4-music-player):同一块板子上的触摸屏音乐播放器,播放 TF 卡里的 MP3 和 WAV,带封面和滚动歌词。
 - [xiaozhi-esp32-p4-a](https://github.com/SmartArduino/xiaozhi-esp32-p4-a):同一块板子上的小智 AI 语音助手移植。
 - [esp32-p4-wifi-csi](https://github.com/SmartArduino/esp32-p4-wifi-csi):用 5 GHz Wi-Fi CSI 做无摄像头的人体活动识别,ESP32-P4 本地推理(基于乐鑫 Function EV Board)。
 - [awesome-esp32-p4](https://github.com/SmartArduino/awesome-esp32-p4):130 多个 ESP32-P4 开源项目。
