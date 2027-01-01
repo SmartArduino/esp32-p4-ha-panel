@@ -9,6 +9,8 @@
 
 > **状态:** 已用 ESP-IDF v5.5.3 编译通过。第一版的上板测试还没有做完,可能有问题,欢迎[反馈](../../issues)。
 
+**开发板资料站:** [接线和开发环境教程](https://p4a.doit.am/docs/) · [引脚和原理图](https://p4a.doit.am/hardware/) · [项目介绍](https://p4a.doit.am/apps/ha/)
+
 ## 功能
 
 | | |
